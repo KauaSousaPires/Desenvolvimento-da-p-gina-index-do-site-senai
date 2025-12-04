@@ -1,0 +1,27 @@
+/* Nova seta limpa e preta (Gamer Style) */
+.seta-gamer {
+    width: 5%;
+}
+
+.seta-gamer .carousel-control-prev-icon,
+.seta-gamer .carousel-control-next-icon {
+    filter: invert(100%); /* Transforma a seta branca em PRETA */
+    width: 3rem;
+    height: 3rem;
+}
+
+.seta-gamer.carousel-control-prev {
+    justify-content: flex-start;
+    left: -50px; /* Joga para fora do card */
+}
+
+.seta-gamer.carousel-control-next {
+    justify-content: flex-end;
+    right: -50px; /* Joga para fora do card */
+}
+
+/* No celular, traz a seta para dentro para não sumir */
+@media (max-width: 768px) {
+    .seta-gamer.carousel-control-prev { left: 0; }
+    .seta-gamer.carousel-control-next { right: 0; }
+}
